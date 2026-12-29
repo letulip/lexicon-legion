@@ -1,0 +1,34 @@
+{
+ "version": 1,
+ "lang": "id",
+ "groups": [
+  {
+   "id": "id-1",
+   "title": "Первые слова",
+   "count": 250,
+   "file": "data/groups/id-1.json",
+   "version": 1
+  },
+  {
+   "id": "id-2",
+   "title": "Еда, покупки, люди, дорога",
+   "count": 249,
+   "file": "data/groups/id-2.json",
+   "version": 1
+  },
+  {
+   "id": "id-4",
+   "title": "Разговор и дела",
+   "count": 255,
+   "file": "data/groups/id-4.json",
+   "version": 1
+  },
+  {
+   "id": "id-3",
+   "title": "Дом, здоровье, одежда, погода",
+   "count": 246,
+   "file": "data/groups/id-3.json",
+   "version": 1
+  }
+ ]
+}

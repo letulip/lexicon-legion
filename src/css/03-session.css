@@ -30,3 +30,6 @@
 .mask{font-family:ui-monospace,Menlo,monospace;font-size:22px;letter-spacing:2px;color:var(--accent);margin-bottom:8px;min-height:28px}
 .intro .q-ru{margin:10px 0}
 .q-form input.hinted{border-color:var(--accent)}
+
+.ex-ru{display:block;margin-top:4px;font-style:normal;font-size:14px}
+.mask{white-space:pre-wrap}

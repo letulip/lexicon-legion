@@ -8,13 +8,16 @@ import { levelFromXp, xpIntoLevel, xpForNextLevel, rankTitle } from './src/core/
 import { advanceStreak, todayStr } from './src/core/streak.js';
 import { GEN_VERSION, GRID_W, GRID_H, MAX_LEN, MIN_MET, buildPacks, packUnlocked, dailyPuzzle } from './src/core/crossword.js';
 import { newPlay, setLetter, clearLetter, revealCell, revealWord, noteHint, checkPlay, entryFilled, entryCells, scorePlay, applySolved } from './src/core/xw-play.js';
+import { LANGS, LANG_KEY, langOf, inheritSettings } from './src/core/langs.js';
 import { mergeGroups, pickDistractors, pickWordDistractors, shuffle } from './src/core/groups.js';
 
-export const APP_VERSION = '0.4.1';
-const STORE_KEY = 'lexicon.store';
+export const APP_VERSION = '0.5.0';
+const LANG = langOf(readRaw(LANG_KEY)), L = LANGS[LANG], STORE_KEY = L.storeKey;
+document.documentElement.dataset.lang = LANG;
+function readRaw(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
 const $ = (s) => document.querySelector(s);
 const MODE_NAMES = { pick: 'узнавание', reverse: 'обратное', type: 'письмо', cloze: 'контекст', trouble: 'разбор ошибки', intro: 'знакомство' };
-const POS = { n: 'сущ.', v: 'глаг.', adj: 'прил.', adv: 'нареч.' };
+const POS = { n: 'сущ.', v: 'глаг.', adj: 'прил.', adv: 'нареч.', pron: 'мест.', prep: 'предлог', conj: 'союз', num: 'числ.', q: 'вопрос', part: 'частица', phr: 'фраза' };
 const LEARN_STAGES = ['intro', 'pick', 'reverse', 'type'];
 
 // ---------- store ----------
@@ -22,16 +25,17 @@ let store = loadStore();
 function loadStore() {
   let raw = null, s = null;
   try { raw = localStorage.getItem(STORE_KEY); s = raw ? JSON.parse(raw) : null; } catch (e) { s = null; }
-  if (!s || !looksLikeStore(s)) return defaultStore();
+  if (!s || !looksLikeStore(s)) return LANG === 'en' ? defaultStore() : inheritSettings(defaultStore(), parse(readRaw(LANGS.en.storeKey)));
   if ((s.schemaVersion || 1) < SCHEMA_VERSION) { try { localStorage.setItem(STORE_KEY + '.bak', raw); } catch (e) {} }
   return migrate(s);
 }
+function parse(raw) { try { return JSON.parse(raw); } catch (e) { return null; } }
 function save() { try { localStorage.setItem(STORE_KEY, JSON.stringify(store)); } catch (e) {} }
 
 // ---------- data ----------
 let catalog = { groups: [] }, groupsData = [], words = [];
 async function loadData() {
-  catalog = await (await fetch('data/catalog.json')).json();
+  catalog = await (await fetch(L.catalog)).json();
   groupsData = await Promise.all(catalog.groups.map(g => fetch(g.file).then(r => r.json())));
   ensureGroups(); rebuildWords();
   const now = Date.now();
@@ -47,6 +51,14 @@ function newLeft() {
   const t = todayStr();
   if (store.stats.newToday.date !== t) store.stats.newToday = { date: t, n: 0 };
   return Math.max(0, store.settings.dailyNew - store.stats.newToday.n);
+}
+
+// ---------- language ----------
+// A reload, not a hot swap: nothing of one language (queue, crossword, caches) can leak into the other's store.
+function setLang(code) { if (code === LANG) return; try { localStorage.setItem(LANG_KEY, code); } catch (e) { return; } location.reload(); }
+function renderLangs() {
+  $('#langs').innerHTML = Object.entries(LANGS).map(([c, x]) => `<button data-lang="${c}" aria-pressed="${c === LANG}">${x.flag} ${x.name}</button>`).join('');
+  $('#langs').onclick = (e) => { const b = e.target.closest('button'); if (b) setLang(b.dataset.lang); };
 }
 
 // ---------- navigation ----------
@@ -89,7 +101,7 @@ function renderHome() {
     const gs = summary(gd.words, store, now);
     const el = document.createElement('div'); el.className = 'group';
     el.innerHTML = `<div class="group-head"><span class="group-title">${g.title}</span><input type="checkbox" class="switch" ${st.enabled ? 'checked' : ''}></div>
-      <div class="group-meta">${g.source} · ${g.level} · ${g.count} слов · выучено ${gs.learned}, узнаю ${gs.known}, в работе ${gs.learning}, новых ${gs.new}</div>
+      <div class="group-meta">${[g.source, g.level].filter(Boolean).map(x => x + ' · ').join('')}${g.count} слов · выучено ${gs.learned}, узнаю ${gs.known}, в работе ${gs.learning}, новых ${gs.new}</div>
       <div class="gbar"><i class="l" style="width:${100 * gs.learned / gs.total}%"></i><i class="k" style="width:${100 * gs.known / gs.total}%"></i><i class="w" style="width:${100 * gs.learning / gs.total}%"></i></div>`;
     el.querySelector('.switch').onchange = (e) => { st.enabled = e.target.checked; rebuildWords(); save(); renderHome(); };
     box.appendChild(el);
@@ -150,9 +162,9 @@ function question() {
   const ruList = `<ul class="q-ru">${word.ru.map(r => `<li>${r}</li>`).join('')}</ul>`;
   if (mode === 'intro') {
     prompt.classList.add('hidden'); $('#btn-dk').classList.add('hidden'); intro.classList.remove('hidden');
-    $('#i-word').textContent = word.w; $('#i-pos').textContent = POS[word.pos] || '';
+    $('#i-word').textContent = word.w; $('#i-pos').textContent = posText(word);
     $('#i-ru').innerHTML = word.ru.map(r => `<li>${r}</li>`).join('');
-    const ex = word.ex && word.ex[0] ? word.ex[0].t.replace(/\[(.+?)\]/, '<mark>$1</mark>') : '';
+    const ex = exampleHtml(word);
     $('#i-ex').innerHTML = ex; $('#i-ex').classList.toggle('hidden', !ex);
     speak(word.w); setTimeout(() => $('#btn-i-next').focus(), 30);
   } else if (mode === 'pick') {
@@ -169,7 +181,10 @@ function question() {
     form.classList.remove('hidden'); setTimeout(() => inp.focus(), 50);
   }
 }
-function clozeText(word) { return word.ex[0].t.replace(/\[(.+?)\]/, (m, f) => `<b>${'_'.repeat(Math.max(4, f.length))}</b>`); }
+const exRu = (word) => word.ex[0].ru ? `<span class="ex-ru">${word.ex[0].ru}</span>` : '';
+function exampleHtml(word) { return word.ex && word.ex[0] ? word.ex[0].t.replace(/\[(.+?)\]/, '<mark>$1</mark>') + exRu(word) : ''; }
+function clozeText(word) { return word.ex[0].t.replace(/\[(.+?)\]/, (m, f) => `<b>${'_'.repeat(Math.max(4, f.length))}</b>`) + exRu(word); }
+const posText = (word) => [POS[word.pos], word.alt && 'также ' + word.alt.join(', ')].filter(Boolean).join(' · ');
 function renderOptions(list, isRight) {
   const box = $('#q-options'); box.classList.remove('hidden');
   list.forEach(v => { const b = document.createElement('button'); b.className = 'opt'; b.textContent = v; b.onclick = () => answer(isRight(v), v); box.appendChild(b); });
@@ -224,9 +239,9 @@ function answer(ok, given) {
   $('#btn-dk').classList.add('hidden');
   $('#fb-verdict').innerHTML = ok ? `<span class="ok">Верно${given === '__typo__' ? ' (с опечаткой)' : ''}${hinted ? ' · с подсказкой' : ''}</span>` : given == null ? '<span class="bad">Не знаю</span>' : '<span class="bad">Мимо</span>';
   $('#fb-srs').textContent = r.hint || `${rankOf(r.p.lvl).title} · ур. ${r.p.lvl}`;
-  $('#fb-word').textContent = word.w; $('#fb-pos').textContent = POS[word.pos] || '';
+  $('#fb-word').textContent = word.w; $('#fb-pos').textContent = posText(word);
   $('#fb-ru').innerHTML = `<ul>${word.ru.map(x => `<li>${x}</li>`).join('')}</ul>`;
-  const ex = word.ex && word.ex[0] ? word.ex[0].t.replace(/\[(.+?)\]/, '<mark>$1</mark>') : '';
+  const ex = exampleHtml(word);
   $('#fb-ex').innerHTML = ex; $('#fb-ex').classList.toggle('hidden', !ex);
   $('#q-feedback').classList.remove('hidden');
   speak(word.w);
@@ -252,13 +267,14 @@ function again() { if (kind === 'learn') startLearn(); else if (kind === 'troubl
 
 // ---------- speech ----------
 let voices = [];
-function loadVoices() { voices = window.speechSynthesis ? speechSynthesis.getVoices().filter(v => /^en/i.test(v.lang)) : []; }
+function loadVoices() { voices = window.speechSynthesis ? speechSynthesis.getVoices().filter(v => L.voice.test(v.lang)) : []; }
 function speak(text) {
   if (!store.settings.sound || !window.speechSynthesis) return;
   try {
     const u = new SpeechSynthesisUtterance(text);
-    const v = voices.find(x => x.voiceURI === store.settings.voiceURI) || voices.find(x => x.lang.replace('_', '-') === store.settings.accent) || voices[0];
-    if (v) u.voice = v; u.lang = store.settings.accent; u.rate = store.settings.rate || 1;
+    const lang = L.tts || store.settings.accent;
+    const v = voices.find(x => x.voiceURI === store.settings.voiceURI) || voices.find(x => x.lang.replace('_', '-') === lang) || voices[0];
+    if (v) u.voice = v; u.lang = lang; u.rate = store.settings.rate || 1;
     speechSynthesis.cancel(); speechSynthesis.speak(u);
   } catch (e) {}
 }
@@ -285,15 +301,21 @@ function bindSettings() {
   on('#set-sound', t => store.settings.sound = t.checked);
   on('#set-xwKeyboard', t => store.settings.xwKeyboard = t.value);
   on('#set-dark', t => { store.settings.dark = t.value; applyTheme(); });
-  $('#btn-export').onclick = () => download(`lexicon-legion-progress-${todayStr()}.json`, JSON.stringify(store, null, 1));
+  $('#btn-export').onclick = () => download(`lexicon-legion-${LANG}-progress-${todayStr()}.json`, JSON.stringify({ lang: LANG, ...store }, null, 1));
   $('#file-import').onchange = (e) => readFile(e.target.files[0], (data) => {
     if (!looksLikeStore(data)) return alert('Это не файл прогресса Lexicon Legion.');
-    if (!confirm('Заменить текущий прогресс содержимым файла?')) return;
+    const to = langOf(data.lang); delete data.lang;        // files exported before languages existed are English
+    if (!confirm(`Заменить прогресс ${LANGS[to].name} содержимым файла?`)) return;
+    if (to !== LANG) {                                     // the file goes to its own language, whichever is open now
+      const key = LANGS[to].storeKey;
+      try { const old = localStorage.getItem(key); if (old) localStorage.setItem(key + '.bak', old); localStorage.setItem(key, JSON.stringify(migrate(data))); } catch (x) { return alert('Не удалось сохранить.'); }
+      return setLang(to);
+    }
     try { localStorage.setItem(STORE_KEY + '.bak', JSON.stringify(store)); } catch (x) {}
     store = migrate(data); ensureGroups(); save(); rebuildWords(); alert('Импортировано.'); go('home');
   });
   $('#file-assess').onchange = (e) => readFile(e.target.files[0], importAssess);
-  $('#btn-reset').onclick = () => { if (confirm('Удалить весь прогресс? Сначала сделайте экспорт.')) { try { localStorage.setItem(STORE_KEY + '.bak', JSON.stringify(store)); } catch (x) {} store = defaultStore(); save(); loadData().then(() => go('home')); } };
+  $('#btn-reset').onclick = () => { if (confirm(`Удалить весь прогресс ${L.name}? Сначала сделайте экспорт.`)) { try { localStorage.setItem(STORE_KEY + '.bak', JSON.stringify(store)); } catch (x) {} store = defaultStore(); save(); loadData().then(() => go('home')); } };
 }
 function importAssess(data) {
   if (!data || data.app !== 'lexicon-legion/assess' || !Array.isArray(data.answers)) return alert('Это не JSON разведки.');
@@ -538,7 +560,7 @@ function wire() {
   $('#btn-next').onclick = next; $('#btn-i-next').onclick = introNext; $('#btn-i-speak').onclick = () => cur && speak(cur.word.w);
   $('#btn-dk').onclick = () => answer(false, null);
   $('#btn-speak').onclick = () => cur && speak(cur.word.w);
-  $('#q-form').onsubmit = (e) => { e.preventDefault(); if (locked) return; const v = $('#q-input').value; if (!v.trim()) return; const c = checkAnswer(v, cur.word.w); answer(c.ok, c.ok ? (c.typo ? '__typo__' : cur.word.w) : v); };
+  $('#q-form').onsubmit = (e) => { e.preventDefault(); if (locked) return; const v = $('#q-input').value; if (!v.trim()) return; const c = checkAnswer(v, cur.word.w, { alt: cur.word.alt, fold: L.fold }); answer(c.ok, c.ok ? (c.typo ? '__typo__' : cur.word.w) : v); };
   $('#btn-hint').onclick = hintStep;
   document.addEventListener('keydown', (e) => {
     if ($('#screen-session').classList.contains('hidden')) return;
@@ -554,5 +576,6 @@ function wire() {
 }
 
 applyTheme();
+renderLangs();
 wire();
 loadData().then(() => go('home')).catch((e) => { $('#t-hint').textContent = 'Не удалось загрузить словарь: ' + e.message; go('home'); });

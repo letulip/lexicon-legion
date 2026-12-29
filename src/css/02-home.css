@@ -31,3 +31,8 @@
 .mode-card .mc-body{flex:1;display:flex;flex-direction:column}
 .mode-card .mc-body small{color:var(--muted);font-size:13px}
 .mode-card .mc-go{color:var(--accent);font-size:20px}
+
+.langs{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;padding:4px;margin-bottom:10px;background:var(--bg2);border-radius:12px}
+.langs button{appearance:none;border:0;background:none;color:var(--muted);font-size:15px;padding:9px;border-radius:9px;cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--card);color:var(--fg);font-weight:600;box-shadow:0 0 0 1px var(--line)}
+[data-lang=id] .only-en{display:none!important}

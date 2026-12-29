@@ -22,10 +22,11 @@ function editDistance(a, b) {
 }
 
 // { ok, typo } — exact (after folding) is ok; one slip in a long word (>= 8 letters) is ok but flagged.
-export function checkAnswer(given, word) {
-  const g = foldSpelling(given), w = foldSpelling(word);
+// alt: other accepted forms of the word (membeli for beli). fold: British/American folding, English only.
+export function checkAnswer(given, word, { alt = [], fold = true } = {}) {
+  const f = fold ? foldSpelling : lettersOnly, g = f(given), forms = [word, ...alt].map(f);
   if (!g) return { ok: false, typo: false };
-  if (g === w) return { ok: true, typo: false };
-  if (w.length >= 8 && editDistance(g, w) === 1) return { ok: true, typo: true };
+  if (forms.includes(g)) return { ok: true, typo: false };
+  if (forms.some(w => w.length >= 8 && editDistance(g, w) === 1)) return { ok: true, typo: true };
   return { ok: false, typo: false };
 }

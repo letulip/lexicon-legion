@@ -1,0 +1,255 @@
+# Покупки, заказ, оплата
+jual|v|продавать|menjual|Di sini [jual] pulsa?|Здесь продают пополнение телефона?
+belanja|v|делать покупки|berbelanja|Saya [belanja] di pasar pagi.|Я закупаюсь на утреннем рынке.
+bon|n|счёт (в кафе), чек|nota|Mbak, minta [bon].|Девушка, счёт, пожалуйста.
+kembalian|n|сдача|uang kembali|Ini [kembalian] Bapak.|Вот ваша сдача.
+diskon|n|скидка||Ada [diskon] kalau beli dua?|Есть скидка, если купить два?
+tawar|v|торговаться; без сахара (о чае)|menawar, nawar|Boleh [tawar]?|Можно поторговаться?
+pas|adj|как раз, ровно||Harga [pas], Pak.|Цена окончательная.
+tunai|n|наличные|cash|Bayar [tunai] atau kartu?|Наличными или картой?
+transfer|v|переводить деньги||Saya [transfer] sekarang, ya.|Я сейчас переведу, хорошо?
+bank|n|банк||[Bank] tutup hari Sabtu.|Банк закрыт в субботу.
+ATM|n|банкомат||Di mana [ATM] terdekat?|Где ближайший банкомат?
+dompet|n|кошелёк||[Dompet] saya hilang.|Я потерял кошелёк.
+gratis|adj|бесплатный||Parkir di sini [gratis].|Парковка здесь бесплатная.
+rupiah|n|рупия||Seratus ribu [rupiah].|Сто тысяч рупий.
+total|n|итого||[Total] berapa, Mbak?|Сколько всего, девушка?
+kasir|n|касса, кассир||Bayar di [kasir], ya.|Оплата на кассе.
+barang|n|вещь, товар||[Barang] ini dari mana?|Откуда этот товар?
+ukuran|n|размер||Ada [ukuran] yang lebih besar?|Есть размер побольше?
+warna|n|цвет||Saya suka [warna] biru.|Мне нравится синий цвет.
+kantong|n|пакет; карман|kresek|Tidak perlu [kantong] plastik.|Пластиковый пакет не нужен.
+tas|n|сумка||[Tas] ini berat.|Эта сумка тяжёлая.
+sewa|v|арендовать|menyewa, nyewa|Saya mau [sewa] mobil dua hari.|Я хочу арендовать машину на два дня.
+tukar|v|обменять (деньги, вещь)|menukar, tuker|Di mana bisa [tukar] uang?|Где можно обменять деньги?
+habis|adj|закончился (о товаре, еде)|abis|Maaf, sudah [habis].|Извините, уже закончилось.
+kosong|adj|пустой, свободный||Meja ini [kosong]?|Этот стол свободен?
+penuh|adj|полный, заполненный||Hotel sudah [penuh].|Отель уже полон.
+pilih|v|выбирать|memilih, milih|Silakan [pilih] sendiri.|Выбирайте сами, пожалуйста.
+cocok|adj|подходящий||Baju ini [cocok] untuk kamu.|Эта рубашка тебе идёт.
+kurang|adv|недостаточно, менее; скинуть (о цене)||Boleh [kurang], Bu?|Можно подешевле, госпожа?
+tambah|v|добавить|menambah, nambah|[Tambah] nasi satu, ya.|Добавьте один рис, пожалуйста.
+saja|adv|просто, только (после слова)|aja|Ini [saja], Mbak.|Только это, девушка.
+kilo|n|килограмм||Mangga satu [kilo] berapa?|Сколько стоит килограмм манго?
+botol|n|бутылка||Dua [botol] air, Pak.|Две бутылки воды.
+gelas|n|стакан||Minta satu [gelas] lagi.|Ещё один стакан, пожалуйста.
+bensin|n|бензин||[Bensin] satu liter.|Один литр бензина.
+pulsa|n|деньги на телефоне||Saya mau isi [pulsa].|Я хочу пополнить телефон.
+# Кафе и еда
+makanan|n|еда||[Makanan] di sini enak.|Еда здесь вкусная.
+minuman|n|напиток||[Minuman] apa yang dingin?|Какие напитки холодные?
+menu|n|меню||Boleh lihat [menu]?|Можно посмотреть меню?
+restoran|n|ресторан||[Restoran] ini mahal.|Этот ресторан дорогой.
+porsi|n|порция||Satu [porsi] sate ayam.|Одна порция куриного сатэ.
+piring|n|тарелка||Minta [piring] kecil.|Можно маленькую тарелку?
+sendok|n|ложка||Tidak ada [sendok], Mas.|Ложки нет.
+garpu|n|вилка||Minta [garpu] satu.|Можно одну вилку?
+pisau|n|нож||[Pisau] ini tajam.|Этот нож острый.
+tisu|n|салфетка|tissue|Ada [tisu], Mbak?|Есть салфетки, девушка?
+sedotan|n|соломинка||Tanpa [sedotan], ya.|Без соломинки, пожалуйста.
+tanpa|prep|без||Kopi hitam [tanpa] gula.|Чёрный кофе без сахара.
+goreng|adj|жареный||Saya mau pisang [goreng].|Я хочу жареный банан.
+bakar|v|жарить на углях; жечь|membakar|Ikan [bakar] satu.|Одна рыба на углях.
+rebus|adj|варёный||Telur [rebus] dua.|Два варёных яйца.
+matang|adj|спелый; готовый (о еде)|mateng|Mangga ini sudah [matang].|Это манго уже спелое.
+mentah|adj|сырой, неспелый||Ikannya masih [mentah].|Рыба ещё сырая.
+manis|adj|сладкий||Teh ini terlalu [manis].|Этот чай слишком сладкий.
+asin|adj|солёный||Supnya agak [asin].|Суп немного солёный.
+asam|adj|кислый|asem|Jeruk ini [asam].|Этот апельсин кислый.
+pahit|adj|горький||Kopi ini [pahit].|Этот кофе горький.
+segar|adj|свежий||Ikan ini masih [segar].|Эта рыба ещё свежая.
+kenyang|adj|сытый||Saya sudah [kenyang].|Я уже наелся.
+sambal|n|острый соус самбал|sambel|[Sambal] dipisah, ya.|Самбал отдельно, пожалуйста.
+kecap|n|соевый соус||Pakai [kecap] manis?|Со сладким соевым соусом?
+cabai|n|перец чили|cabe|Jangan pakai [cabai].|Без чили, пожалуйста.
+bawang|n|лук||Saya tidak suka [bawang].|Я не люблю лук.
+bawang putih|phr|чеснок||Beli [bawang putih] sedikit.|Купи немного чеснока.
+minyak|n|масло (растительное)||[Minyak] goreng habis.|Масло для жарки закончилось.
+mentega|n|сливочное масло||Roti dengan [mentega].|Хлеб с маслом.
+keju|n|сыр||[Keju] di sini mahal.|Сыр здесь дорогой.
+madu|n|мёд||Teh dengan [madu].|Чай с мёдом.
+tepung|n|мука||Beli [tepung] satu kilo.|Купи килограмм муки.
+beras|n|рис (сухой, крупа)||[Beras] lima kilo, Bu.|Пять килограммов риса.
+mie|n|лапша|mi|[Mie] goreng tidak pedas.|Жареная лапша, не острая.
+sup|n|суп|sop|[Sup] ini masih panas.|Этот суп ещё горячий.
+soto|n|пряный суп сото||[Soto] ayam satu, Bu.|Один куриный сото.
+sate|n|шашлычки сатэ||[Sate] ayam sepuluh tusuk.|Десять палочек куриного сатэ.
+bakso|n|суп с фрикадельками||Anak saya suka [bakso].|Мой ребёнок любит баксо.
+tempe|n|темпе (соевые бобы)||[Tempe] goreng enak.|Жареный темпе вкусный.
+tahu goreng|phr|жареный тофу||[Tahu goreng] pakai sambal.|Жареный тофу с самбалом.
+kacang|n|орехи, арахис||Saya alergi [kacang].|У меня аллергия на орехи.
+kentang|n|картошка||[Kentang] goreng satu.|Одна картошка фри.
+wortel|n|морковь||[Wortel] setengah kilo.|Полкило моркови.
+tomat|n|помидор||[Tomat] ini merah sekali.|Этот помидор очень красный.
+timun|n|огурец|mentimun, ketimun|Beli [timun] dua.|Купи два огурца.
+kol|n|капуста|kubis|[Kol] ini besar.|Эта капуста большая.
+jagung|n|кукуруза||[Jagung] bakar di pantai.|Кукуруза на углях на пляже.
+jahe|n|имбирь||Teh [jahe] hangat.|Тёплый имбирный чай.
+sapi|n|корова; говядина||Ini daging [sapi]?|Это говядина?
+babi|n|свинья; свинина||Ada [babi] di dalamnya?|Там есть свинина?
+bebek|n|утка||[Bebek] goreng di Ubud terkenal.|Жареная утка в Убуде знаменита.
+udang|n|креветка||[Udang] bakar satu porsi.|Одна порция креветок на гриле.
+cumi|n|кальмар|cumi-cumi|[Cumi] goreng tepung.|Кальмары в кляре.
+mangga|n|манго||[Mangga] ini manis.|Это манго сладкое.
+kelapa|n|кокос||[Kelapa] muda satu, Pak.|Один молодой кокос.
+nanas|n|ананас||[Nanas] ini asam manis.|Этот ананас кисло-сладкий.
+semangka|n|арбуз||Jus [semangka] tanpa gula.|Арбузный сок без сахара.
+pepaya|n|папайя||Saya makan [pepaya] setiap pagi.|Я ем папайю каждое утро.
+jeruk|n|апельсин, мандарин||Es [jeruk] satu.|Один апельсиновый сок со льдом.
+jeruk nipis|phr|лайм||Tambah [jeruk nipis] sedikit.|Добавьте немного лайма.
+alpukat|n|авокадо||Jus [alpukat] pakai cokelat.|Сок из авокадо с шоколадом.
+apel|n|яблоко||[Apel] ini dari Malang.|Эти яблоки из Маланга.
+anggur|n|виноград; вино||[Anggur] ini manis.|Этот виноград сладкий.
+jus|n|сок||[Jus] mangga dua.|Два сока из манго.
+bir|n|пиво||[Bir] dingin satu.|Одно холодное пиво.
+kue|n|печенье, пирожное||Ibu membuat [kue].|Мама печёт пирожные.
+cokelat|n|шоколад; коричневый|coklat|Anak-anak suka [cokelat].|Дети любят шоколад.
+permen|n|конфета||Jangan makan [permen] banyak.|Не ешь много конфет.
+es krim|phr|мороженое|eskrim|Mau [es krim] rasa apa?|Мороженое с каким вкусом?
+sarapan|n|завтрак; завтракать||[Sarapan] jam berapa?|Во сколько завтрак?
+makan siang|phr|обед; обедать||Ayo [makan siang] bersama.|Давайте вместе пообедаем.
+makan malam|phr|ужин; ужинать||Kita [makan malam] di rumah.|Мы ужинаем дома.
+rasa|n|вкус; чувство||[Rasa] sup ini aneh.|У этого супа странный вкус.
+coba dulu|phr|сначала попробуй||[Coba dulu], enak kok.|Сначала попробуй, это вкусно.
+air putih|phr|питьевая вода (простая)||[Air putih] saja, terima kasih.|Просто воды, спасибо.
+galon|n|бутыль воды 19 литров||Saya pesan dua [galon] air.|Я закажу две бутыли воды.
+antar|v|доставить, отвезти|mengantar, anter, nganter|Bisa [antar] ke rumah?|Можете доставить домой?
+jemput|v|забрать, встретить (кого-то)|menjemput|Saya [jemput] anak di sekolah.|Я забираю ребёнка из школы.
+masak|v|готовить (еду)|memasak|Siapa yang [masak]?|Кто готовил?
+potong|v|резать|memotong|Tolong [potong] ayamnya.|Порежьте, пожалуйста, курицу.
+halal|adj|халяльный||Restoran ini [halal].|Этот ресторан халяльный.
+# Люди и разговор
+keluarga|n|семья||[Keluarga] saya di Rusia.|Моя семья в России.
+orang tua|phr|родители|orangtua|[Orang tua] saya sudah pensiun.|Мои родители уже на пенсии.
+ayah|n|папа||[Ayah] saya suka memancing.|Мой папа любит рыбачить.
+kakek|n|дедушка||[Kakek] saya umur delapan puluh.|Моему дедушке восемьдесят.
+nenek|n|бабушка||[Nenek] membuat kue.|Бабушка печёт пирожки.
+bayi|n|младенец||[Bayi] itu lucu.|Тот малыш милый.
+saudara|n|родственник, брат или сестра||Kamu punya berapa [saudara]?|Сколько у тебя братьев и сестёр?
+pacar|n|парень или девушка (пара)||Dia [pacar] saya.|Это мой парень.
+tetangga|n|сосед||[Tetangga] saya baik.|Мой сосед хороший.
+tamu|n|гость||Malam ini ada [tamu].|Сегодня вечером будут гости.
+guru|n|учитель||Istri saya [guru].|Моя жена – учительница.
+sopir|n|водитель|supir|[Sopir] menunggu di depan.|Водитель ждёт у входа.
+polisi|n|полиция, полицейский||Awas, ada [polisi].|Осторожно, полиция.
+bule|n|белый иностранец (разг.)||Banyak [bule] di Canggu.|В Чангу много иностранцев.
+turis|n|турист||Saya bukan [turis].|Я не турист.
+bos|n|начальник||[Bos] saya orang Jakarta.|Мой начальник из Джакарты.
+umur|n|возраст|usia|[Umur] kamu berapa?|Сколько тебе лет?
+kenal|v|быть знакомым|mengenal|Saya [kenal] dia.|Я с ним знаком.
+kenalkan|phr|познакомьтесь||[Kenalkan], ini istri saya.|Познакомьтесь, это моя жена.
+bertemu|v|встретиться|ketemu|Kita [bertemu] jam tujuh.|Встретимся в семь.
+bilang|v|сказать (разг.)||Dia [bilang] besok bisa.|Он сказал, что завтра можно.
+kata|n|слово; «говорит»||Apa arti [kata] ini?|Что значит это слово?
+cerita|n|рассказ, история; рассказывать||[Cerita] ini lucu.|Эта история смешная.
+arti|n|значение|makna|Apa [arti] kata itu?|Каково значение того слова?
+ulang|v|повторить|mengulang, ulangi|Tolong [ulang] sekali lagi.|Повторите, пожалуйста, ещё раз.
+paham|v|понимать, улавливать|mengerti|Oh, saya [paham] sekarang.|А, теперь понял.
+lupa|v|забыть||Saya [lupa] nama kamu.|Я забыл твоё имя.
+ingat|v|помнить||Kamu [ingat] saya?|Ты меня помнишь?
+pikir|v|думать|berpikir, mikir|Saya [pikir] dulu, ya.|Я сначала подумаю.
+percaya|v|верить||Saya [percaya] kamu.|Я тебе верю.
+cinta|n|любовь; любить||[Cinta] itu indah.|Любовь прекрасна.
+sayang|v|любить, дорожить; дорогой; жаль||Ibu [sayang] anaknya.|Мама любит своего ребёнка.
+janji|n|обещание; договорённость||Saya ada [janji] jam tiga.|У меня встреча в три.
+undang|v|приглашать|mengundang|Terima kasih sudah [undang] saya.|Спасибо, что пригласили меня.
+ajak|v|позвать с собой|mengajak, ngajak|Dia [ajak] saya makan.|Он позвал меня поесть.
+ikut|v|присоединиться, пойти вместе||Boleh saya [ikut]?|Можно мне с вами?
+ayo|phr|давай!, пошли!|yuk|[Ayo], kita pergi!|Давай, пошли!
+silakan|phr|прошу (приглашение)|silahkan|[Silakan] duduk, Pak.|Прошу, садитесь.
+tentu|adv|конечно||[Tentu] saja boleh.|Конечно, можно.
+oke|phr|ладно, окей|ok|[Oke], sampai nanti.|Ладно, до скорого.
+betul|adj|верно, точно|benar|[Betul], ini rumah saya.|Верно, это мой дом.
+nggak apa-apa|phr|ничего страшного|tidak apa-apa, gak apa-apa, gapapa|[Nggak apa-apa], santai saja.|Ничего страшного, спокойно.
+bukan|part|не (перед существительным); нет, не то||Saya [bukan] orang Amerika.|Я не американец.
+selamat|phr|поздравляю; невредимый, спасшийся||[Selamat] ulang tahun!|С днём рождения!
+selamat datang|phr|добро пожаловать||[Selamat datang] di Bali!|Добро пожаловать на Бали!
+selamat jalan|phr|счастливого пути||[Selamat jalan], hati-hati!|Счастливого пути, осторожнее!
+selamat makan|phr|приятного аппетита||[Selamat makan], semuanya!|Всем приятного аппетита!
+sampai|prep|до; прибыть||Buka [sampai] jam sepuluh.|Открыто до десяти.
+bersama|prep|вместе|bareng|Kita pergi [bersama].|Поедем вместе.
+sendiri|adv|один, сам|sendirian|Saya tinggal [sendiri].|Я живу один.
+# Время
+detik|n|секунда||Tunggu sepuluh [detik].|Подожди десять секунд.
+menit|n|минута||Lima [menit] lagi, ya.|Ещё пять минут.
+hari ini|phr|сегодня||[Hari ini] saya sibuk.|Сегодня я занят.
+lusa|adv|послезавтра||[Lusa] saya ke Jakarta.|Послезавтра я еду в Джакарту.
+Senin|n|понедельник||Hari [Senin] saya kerja.|В понедельник я работаю.
+Selasa|n|вторник||Sampai jumpa hari [Selasa].|До встречи во вторник.
+Rabu|n|среда||Pasar buka hari [Rabu].|Рынок открыт в среду.
+Kamis|n|четверг||Hari [Kamis] kantor tutup.|В четверг офис закрыт.
+Jumat|n|пятница||Hari [Jumat] macet sekali.|В пятницу большие пробки.
+Sabtu|n|суббота||[Sabtu] malam kita keluar.|В субботу вечером мы куда-нибудь выйдем.
+setiap|pron|каждый|tiap|[Setiap] pagi saya lari.|Каждое утро я бегаю.
+sering|adv|часто||Saya [sering] makan di sini.|Я часто здесь ем.
+jarang|adv|редко||Dia [jarang] masak.|Он редко готовит.
+dulu|adv|сначала; раньше, прежде||Saya mandi [dulu].|Я сначала помоюсь.
+lalu|conj|затем; прошлый||Lurus, [lalu] belok kiri.|Прямо, затем налево.
+sebelum|conj|до того как, перед||Cuci tangan [sebelum] makan.|Мой руки перед едой.
+setelah|conj|после, после того как|sesudah|[Setelah] makan kita pulang.|После еды поедем домой.
+terlambat|adj|опоздавший; опаздывать|telat|Maaf, saya [terlambat] sepuluh menit.|Извините, я опоздал на десять минут.
+libur|n|выходной, каникулы|liburan|Besok hari [libur].|Завтра выходной.
+ulang tahun|phr|день рождения|ultah|Kapan [ulang tahun] kamu?|Когда у тебя день рождения?
+sejak|prep|с (какого-то времени)||Saya di Bali [sejak] Mei.|Я на Бали с мая.
+selama|prep|в течение||Menginap [selama] tiga malam.|Остановлюсь на три ночи.
+# Транспорт и дорога
+belok|v|поворачивать||[Belok] kanan di depan.|Поверните направо впереди.
+berhenti|v|остановиться, перестать|stop|Tolong [berhenti] di sini.|Остановитесь здесь, пожалуйста.
+naik|v|подниматься; ехать на (транспорте)||Saya [naik] ojek saja.|Я поеду на мототакси.
+turun|v|спускаться; выходить из транспорта||Saya [turun] di sini.|Я выйду здесь.
+ojek|n|мототакси||Panggil [ojek] saja.|Просто вызови мототакси.
+taksi|n|такси|taxi|[Taksi] ini pakai argo?|Это такси по счётчику?
+bus|n|автобус|bis|[Bus] berangkat jam delapan.|Автобус отправляется в восемь.
+kapal|n|корабль, паром||[Kapal] ke Lombok jam berapa?|Во сколько паром на Ломбок?
+pesawat|n|самолёт||[Pesawat] saya jam enam pagi.|Мой самолёт в шесть утра.
+bandara|n|аэропорт||Ke [bandara] berapa lama?|Сколько ехать до аэропорта?
+sepeda|n|велосипед||Anak saya naik [sepeda].|Мой ребёнок катается на велосипеде.
+helm|n|шлем||Saya perlu dua [helm].|Мне нужно два шлема.
+macet|adj|стоящий в пробке||Jalan ke Denpasar [macet].|Дорога в Денпасар стоит.
+parkir|v|парковать; парковка||Boleh [parkir] di sini?|Можно здесь припарковаться?
+berangkat|v|отправляться, выезжать||Kita [berangkat] jam lima.|Мы выезжаем в пять.
+tiba|v|прибывать||Pesawat [tiba] jam sembilan.|Самолёт прибывает в девять.
+paspor|n|паспорт||Boleh lihat [paspor]?|Можно посмотреть паспорт?
+alamat|n|адрес||Kirim [alamat] kamu, ya.|Пришли свой адрес.
+peta|n|карта (местности)||Saya lihat di [peta].|Я посмотрю на карте.
+lampu merah|phr|светофор||Belok kiri di [lampu merah].|На светофоре налево.
+jembatan|n|мост||Setelah [jembatan] belok kanan.|После моста направо.
+simpang|n|перекрёсток|perempatan, persimpangan|Di [simpang] itu lurus saja.|На том перекрёстке прямо.
+sebelah|n|сторона, рядом с|samping|Warung ada di [sebelah] bank.|Варунг рядом с банком.
+utara|n|север||Lovina ada di [utara].|Ловина на севере.
+selatan|n|юг||Kuta di [selatan] Bali.|Кута на юге Бали.
+timur|n|восток||Matahari terbit di [timur].|Солнце встаёт на востоке.
+barat|n|запад||Angin dari [barat].|Ветер с запада.
+nyasar|v|заблудиться|tersesat, kesasar|Maaf, saya [nyasar].|Извините, я заблудился.
+lewat|v|проходить мимо, проезжать; через||Kita [lewat] jalan kecil.|Поедем по маленькой дороге.
+# Ещё продукты и блюда
+nasi goreng|phr|жареный рис||[Nasi goreng] satu, tidak pedas.|Один жареный рис, не острый.
+nasi campur|phr|рис с разными закусками||[Nasi campur] pakai ikan, Bu.|Наси чампур с рыбой, пожалуйста.
+gado-gado|n|овощи с арахисовым соусом|gado gado|[Gado-gado] tanpa telur, ya.|Гадо-гадо без яйца, пожалуйста.
+bubur|n|каша||[Bubur] ayam untuk sarapan.|Рисовая каша с курицей на завтрак.
+kerupuk|n|хрустящие чипсы к еде|krupuk|Tambah [kerupuk], Mas.|Добавьте крупук, пожалуйста.
+keripik|n|чипсы|kripik|[Keripik] pisang ini enak.|Эти банановые чипсы вкусные.
+saus|n|соус|saos|Minta [saus] tomat.|Можно кетчуп?
+merica|n|чёрный перец|lada|Tambah [merica] sedikit.|Добавьте немного перца.
+kunyit|n|куркума||Beli [kunyit] segar.|Купи свежую куркуму.
+serai|n|лемонграсс|sereh|Teh [serai] satu.|Один чай с лемонграссом.
+santan|n|кокосовое молоко||Sup ini pakai [santan].|Этот суп на кокосовом молоке.
+bayam|n|шпинат||Sayur [bayam], Bu.|Шпинат, пожалуйста.
+kangkung|n|водяной шпинат||[Kangkung] pakai bawang putih.|Кангкунг с чесноком.
+terong|n|баклажан|terung|[Terong] bakar enak.|Баклажан на углях вкусный.
+buncis|n|стручковая фасоль||Beli [buncis] setengah kilo.|Купи полкило фасоли.
+jamur|n|грибы||Saya suka sup [jamur].|Я люблю грибной суп.
+labu|n|тыква||Kue [labu] ini manis.|Этот тыквенный пирог сладкий.
+durian|n|дуриан||Dilarang bawa [durian] ke hotel.|В отель нельзя приносить дуриан.
+rambutan|n|рамбутан||[Rambutan] murah di musim hujan.|В сезон дождей рамбутан дешёвый.
+salak|n|салак, змеиный фрукт||Kulit [salak] seperti kulit ular.|Кожура салака похожа на змеиную кожу.
+nangka|n|джекфрут||[Nangka] ini sudah matang.|Этот джекфрут уже спелый.
+buah naga|phr|питайя, драконий фрукт||[Buah naga] merah lebih manis.|Красная питайя слаще.
+manggis|n|мангостин||[Manggis] satu kilo, Bu.|Килограмм мангостинов, пожалуйста.
+melon|n|дыня||Jus [melon] dingin.|Холодный дынный сок.
+stroberi|n|клубника||[Stroberi] dari Bedugul.|Клубника из Бедугула.
+es batu|phr|кубики льда||Tanpa [es batu], ya.|Без льда, пожалуйста.
+kepiting|n|краб||[Kepiting] di Jimbaran enak.|Крабы в Джимбаране вкусные.
+sosis|n|сосиска||Telur dan [sosis], Mbak.|Яйца и сосиски, девушка.
+yogurt|n|йогурт||Beli [yogurt] tanpa gula.|Купи йогурт без сахара.
+vegetarian|adj|вегетарианский|vegetaris|Ada makanan [vegetarian]?|Есть вегетарианская еда?
