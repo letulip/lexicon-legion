@@ -42,7 +42,6 @@ ganti|v|заменить, сменить|mengganti|Saya mau [ganti] kamar.|Я х
 pindah|v|переезжать||Kami [pindah] bulan depan.|Мы переезжаем в следующем месяце.
 pemilik|n|хозяин, владелец||Siapa [pemilik] rumah ini?|Кто хозяин этого дома?
 kontrak|n|договор||Saya mau baca [kontrak].|Я хочу прочитать договор.
-perabot|n|мебель||Rumah ini ada [perabot]?|В этом доме есть мебель?
 tukang|n|мастер, рабочий||Besok [tukang] datang.|Завтра придёт мастер.
 alat|n|инструмент, прибор||[Alat] ini untuk apa?|Для чего этот инструмент?
 palu|n|молоток||Kamu punya [palu]?|У тебя есть молоток?
@@ -57,14 +56,14 @@ semut|n|муравей||Ada [semut] di gula.|В сахаре муравьи.
 kecoa|n|таракан|kecoak|Ada [kecoa] di dapur!|На кухне таракан!
 cicak|n|домашний геккон||[Cicak] makan nyamuk.|Геккон ест комаров.
 # Тело и здоровье
-badan|n|тело|tubuh|[Badan] saya panas.|У меня жар.
+badan|n|тело|tubuh|[Badan] saya sakit semua.|У меня болит всё тело.
 kepala|n|голова||[Kepala] saya pusing.|У меня кружится голова.
 mata|n|глаз||[Mata] saya merah.|У меня красные глаза.
 telinga|n|ухо|kuping|[Telinga] saya sakit.|У меня болит ухо.
 hidung|n|нос||[Hidung] saya tersumbat.|У меня заложен нос.
 mulut|n|рот||Buka [mulut], ya.|Откройте рот.
 gigi|n|зуб||Saya sakit [gigi].|У меня болит зуб.
-rambut|n|волосы||Saya mau potong [rambut].|Я хочу подстричься.
+rambut|n|волосы||[Rambut] dia panjang.|У неё длинные волосы.
 muka|n|лицо|wajah|Cuci [muka] dulu.|Сначала умойся.
 leher|n|шея||[Leher] saya kaku.|У меня затекла шея.
 tangan|n|рука, кисть||Cuci [tangan] dengan sabun.|Мой руки с мылом.
@@ -76,7 +75,7 @@ punggung|n|спина||Pijat [punggung] saja.|Массаж только спин
 kulit|n|кожа||[Kulit] saya merah kena matahari.|Моя кожа обгорела на солнце.
 darah|n|кровь||Ada [darah] di tangan kamu.|У тебя кровь на руке.
 jantung|n|сердце (орган)||Kakek sakit [jantung].|У дедушки больное сердце.
-hati|n|душа, сердце; печень||Dia orang baik [hati].|Он добрый человек.
+hati|n|душа, сердце; печень||Dia punya [hati] yang baik.|У него доброе сердце.
 demam|n|температура, жар||Anak saya [demam].|У моего ребёнка температура.
 batuk|n|кашель; кашлять||Obat [batuk], Mbak.|Лекарство от кашля, девушка.
 pilek|n|насморк||Saya [pilek] sejak kemarin.|У меня насморк со вчерашнего дня.
@@ -108,7 +107,7 @@ kemeja|n|рубашка с воротником||[Kemeja] putih itu bagus.|Та 
 rok|n|юбка||[Rok] ini cocok untuk kamu.|Эта юбка тебе идёт.
 jaket|n|куртка||Bawa [jaket], di gunung dingin.|Возьми куртку, в горах холодно.
 topi|n|шляпа, кепка||Pakai [topi], panas sekali.|Надень кепку, очень жарко.
-sandal|n|сандалии, шлёпанцы|sendal|Lepas [sandal] di sini.|Снимите обувь здесь.
+sandal|n|сандалии, шлёпанцы|sendal|[Sandal] saya hilang.|Мои сандалии пропали.
 kaus kaki|phr|носки|kaos kaki|Di Bali tidak perlu [kaus kaki].|На Бали носки не нужны.
 payung|n|зонт||Bawa [payung], nanti hujan.|Возьми зонт, будет дождь.
 jas hujan|phr|дождевик|mantel|[Jas hujan] di bawah jok.|Дождевик под сиденьем.

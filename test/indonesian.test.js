@@ -61,6 +61,17 @@ test('short synonyms are never offered against each other', () => {
   assert.ok(sameMeaning(by('untuk'), by('buat'))); assert.ok(!sameMeaning(by('nasi'), by('kopi')));
 });
 
+test('"что?" and "как?" never stand on one card: apa, siapa and bagaimana all can be "как" in Russian', () => {
+  const by = (x) => words.find(w => w.w === x), how = by('bagaimana');
+  for (const x of ['apa', 'siapa']) {
+    assert.ok(sameMeaning(by(x), how), x);
+    for (let i = 0; i < 200; i++) {
+      assert.ok(!pickDistractors(by(x), words).includes(how.ru[0])); assert.ok(!pickDistractors(how, words).includes(by(x).ru[0]));
+      assert.ok(!pickWordDistractors(by(x), words).includes('bagaimana')); assert.ok(!pickWordDistractors(how, words).includes(x));
+    }
+  }
+});
+
 test('crosswords build from Indonesian groups', () => {
   for (const g of groups) { const p = buildPacks(g.words, { groupId: g.id }); assert.ok(p.length >= 15, `${g.id}: ${p.length}`); for (const x of p) assert.deepEqual(validate(x), []); }
 });

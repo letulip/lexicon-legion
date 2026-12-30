@@ -3,7 +3,7 @@ halo|phr|привет, алло||[Halo], apa kabar?|Привет, как дел�
 terima kasih|phr|спасибо|makasih, terimakasih|[Terima kasih] banyak, Pak.|Большое спасибо, господин.
 saya|pron|я (вежливо, со всеми)||[Saya] dari Rusia.|Я из России.
 ini|pron|это, этот (рядом)||[Ini] apa?|Что это?
-apa|q|что?; какой?||[Apa] nama jalan ini?|Как называется эта улица?
+apa|q|что?; какой?; как? (в «как дела», «как называется»)||[Apa] ini?|Что это?
 ya|part|да|iya|[Ya], saya mau.|Да, я хочу.
 tidak|part|не (перед глаголом и прилагательным); нет||Saya [tidak] tahu.|Я не знаю.
 mau|v|хотеть; собираться||Saya [mau] kopi.|Я хочу кофе.
@@ -28,7 +28,7 @@ dari|prep|из, от||Dia datang [dari] Jakarta.|Он приехал из Джа
 pergi|v|уходить, ехать (куда-то)||Kami [pergi] ke pasar.|Мы едем на рынок.
 rumah|n|дом||[Rumah] saya dekat.|Мой дом близко.
 orang|n|человек, люди||Ada berapa [orang]?|Сколько человек?
-siapa|q|кто?||[Siapa] nama kamu?|Как тебя зовут?
+siapa|q|кто?; как? (в «как тебя зовут»)||[Siapa] itu?|Кто это?
 satu|num|один||Kopi [satu], ya.|Один кофе, пожалуйста.
 dua|num|два||Saya punya [dua] anak.|У меня двое детей.
 tiga|num|три||Kami tinggal [tiga] hari.|Мы останемся на три дня.
@@ -40,7 +40,8 @@ nasi|n|рис (варёный)||Saya makan [nasi] setiap hari.|Я ем рис к
 kopi|n|кофе||[Kopi] ini enak.|Этот кофе вкусный.
 teh|n|чай||Mau [teh] atau kopi?|Чай или кофе?
 apa kabar|phr|как дела?||[Apa kabar], Pak Made?|Как дела, господин Маде?
-nama|n|имя, название||[Nama] saya Ivan.|Меня зовут Иван.
+nama|n|имя, название||[Nama] saya Ivan.|Моё имя – Иван.
+siapa nama kamu|phr|как тебя зовут?|siapa namamu, nama kamu siapa, namamu siapa|Halo, [siapa nama kamu]?|Привет, как тебя зовут?
 dia|pron|он, она||[Dia] teman saya.|Он мой друг.
 dan|conj|и||Nasi [dan] ayam.|Рис и курица.
 atau|conj|или||Hari ini [atau] besok?|Сегодня или завтра?
@@ -53,7 +54,7 @@ empat|num|четыре||Meja untuk [empat] orang.|Столик на четвер
 lima|num|пять||Tunggu [lima] menit.|Подождите пять минут.
 selamat siang|phr|добрый день (с 11 до 15)||[Selamat siang], ada kamar kosong?|Добрый день, есть свободный номер?
 selamat malam|phr|добрый вечер; спокойной ночи||[Selamat malam], sampai besok.|Спокойной ночи, до завтра.
-hari|n|день (сутки)||[Hari] ini panas.|Сегодня жарко.
+hari|n|день (сутки)||Saya kerja setiap [hari].|Я работаю каждый день.
 sekarang|adv|сейчас, теперь||Kita berangkat [sekarang].|Мы выезжаем сейчас.
 besok|adv|завтра||[Besok] saya libur.|Завтра у меня выходной.
 kemarin|adv|вчера; на днях||[Kemarin] hujan.|Вчера шёл дождь.
@@ -135,7 +136,7 @@ pulang|v|возвращаться домой||Saya mau [pulang].|Я хочу д�
 kembali|v|возвращаться; обратно|balik|Dia akan [kembali] besok.|Он вернётся завтра.
 jam|n|час; часы||Sekarang [jam] berapa?|Который сейчас час?
 pagi|n|утро||Besok [pagi] kita ke pantai.|Завтра утром поедем на пляж.
-siang|n|день (с 11 до 15)||Kita makan [siang] di mana?|Где мы обедаем?
+siang|n|день (с 11 до 15)||[Siang] ini panas sekali.|Сегодня днём очень жарко.
 sore|n|вторая половина дня (15–18)||Nanti [sore] saya datang.|Я приду ближе к вечеру.
 malam|n|вечер, ночь|malem|Tadi [malam] saya tidak tidur.|Прошлой ночью я не спал.
 nanti|adv|потом, позже||[Nanti] saya telepon.|Я потом позвоню.

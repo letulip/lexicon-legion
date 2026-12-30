@@ -119,7 +119,7 @@ kata sandi|phr|пароль|password, sandi|Apa [kata sandi] WiFi?|Какой п
 internet|n|интернет||[Internet] di sini lambat.|Интернет здесь медленный.
 sinyal|n|сигнал, связь||Tidak ada [sinyal] di gunung.|В горах нет связи.
 lambat|adj|медленный|lemot|Komputer ini [lambat].|Этот компьютер медленный.
-baterai|n|батарея|batere, baterei|[Baterai] HP saya habis.|У меня сел телефон.
+baterai|n|батарея|batere, baterei|[Baterai] ini sudah habis.|Эта батарея уже села.
 cas|v|заряжать (телефон)|charge, ngecas|Boleh [cas] HP di sini?|Можно здесь зарядить телефон?
 foto|n|фотография||Boleh minta [foto]?|Можно фото?
 gambar|n|картинка, рисунок||[Gambar] ini bagus.|Этот рисунок красивый.
@@ -145,7 +145,7 @@ pura|n|балийский храм||[Pura] ini sangat tua.|Этот храм о�
 gereja|n|церковь||Hari Minggu mereka ke [gereja].|В воскресенье они ходят в церковь.
 bioskop|n|кинотеатр||[Bioskop] ada di mal.|Кинотеатр в торговом центре.
 mal|n|торговый центр|mall|Kita ke [mal] naik taksi.|В торговый центр поедем на такси.
-dunia|n|мир, свет||Keliling [dunia] itu mahal.|Кругосветка – это дорого.
+dunia|n|мир, свет||Saya mau keliling [dunia].|Я хочу объехать весь мир.
 # Документы
 visa|n|виза||[Visa] saya habis bulan depan.|Моя виза заканчивается в следующем месяце.
 imigrasi|n|иммиграционная служба||Saya harus ke [imigrasi].|Мне надо в иммиграционную службу.
@@ -210,7 +210,7 @@ sementara|adv|временно; пока||Ini alamat [sementara].|Это вре�
 tiba-tiba|adv|вдруг|tiba tiba|[Tiba-tiba] hujan.|Вдруг пошёл дождь.
 jenis|n|вид, сорт|macam|Ada berapa [jenis] mangga?|Сколько есть сортов манго?
 arah|n|направление||[Arah] mana ke pantai?|В какой стороне пляж?
-jarak|n|расстояние||[Jarak] ke Ubud berapa kilo?|Сколько километров до Убуда?
+jarak|n|расстояние||Berapa [jarak] ke Ubud?|Какое расстояние до Убуда?
 lokasi|n|местоположение, геолокация||Kirim [lokasi] kamu.|Пришли свою геолокацию.
 daerah|n|район, местность||[Daerah] ini banyak vila.|В этом районе много вилл.
 biaya|n|стоимость, расходы|ongkos|[Biaya] antar berapa?|Сколько стоит доставка?
